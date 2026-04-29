@@ -1,0 +1,272 @@
+versao: "1.0"
+
+estrategia_classificacao:
+  eixo_principal: "decisao + dinheiro + gestao + tecnologia + execucao"
+  incluir_hard_scifi: true
+  regra_hard_scifi: "Permitir ficção científica apenas se for hard-scifi, com base técnica, científica, tecnológica ou especulativa consistente. Avaliar por qualidade do gênero e recepção crítica, não por aplicação em projetos industriais."
+  penalizar_ou_ignorar:
+    - idiomas
+    - autoajuda generica
+    - produtividade rasa
+    - marketing digital basico
+    - ficcao generica
+    - romance comum
+    - fantasia sem base cientifica
+    - financas especulativas de curto prazo
+    - conteudo motivacional sem metodo
+
+temas:
+  - id: projetos_industriais_capex
+    rotulo_pt: Projetos industriais, CAPEX e execução
+    prioridade: nucleo
+    categorias: ["livros", "artigos"]
+    consultas_en:
+      - industrial project management
+      - capital project management
+      - industrial capital projects
+      - megaproject management
+      - complex project delivery
+      - industrial project delivery
+      - EPC project management
+      - project controls industrial projects
+      - construction project controls
+      - industrial construction management
+      - advanced work packaging
+      - commissioning and startup management
+      - constructability industrial projects
+      - field engineering management
+      - construction productivity analytics
+    consultas_pt:
+      - gestão de projetos industriais
+      - gerenciamento de projetos industriais
+      - projetos de capital
+      - gestão de CAPEX
+      - megaprojetos
+      - controle de projetos industriais
+      - planejamento de obras industriais
+      - montagem industrial
+      - comissionamento industrial
+      - start-up industrial
+      - construtibilidade
+      - engenharia de campo
+      - AWP projetos industriais
+
+  - id: contratos_claims_governanca
+    rotulo_pt: Contratos, pleitos, governança e mudanças
+    prioridade: nucleo
+    categorias: ["livros", "artigos"]
+    consultas_en:
+      - contract management industrial projects
+      - construction claims management
+      - claims avoidance capital projects
+      - dispute avoidance construction
+      - change order management
+      - contractual risk management
+      - EPC contract management
+      - FIDIC claims
+      - delay analysis construction disputes
+      - dispute avoidance construction
+    consultas_pt:
+      - gestão de contratos industriais
+      - gestão contratual em obras
+      - pleitos contratuais
+      - anti-pleitos
+      - claims em construção
+      - gestão de mudanças contratuais
+      - riscos contratuais
+      - governança de projetos
+      - prevenção de disputas em contratos
+      - análise de atraso em obras
+
+  - id: portfolio_pmo_estrategia
+    rotulo_pt: Portfólio, PMO e estratégia executiva
+    prioridade: nucleo
+    categorias: ["livros", "artigos"]
+    consultas_en:
+      - capital project portfolio management
+      - CAPEX governance
+      - capital allocation industrial projects
+      - stage gate capital projects
+      - project portfolio governance
+      - strategic PMO capital projects
+      - portfolio risk management
+    consultas_pt:
+      - gestão de portfólio CAPEX
+      - governança de portfólio
+      - PMO estratégico
+      - PMO em projetos industriais
+      - alocação de capital em projetos
+      - gestão de portfólio de projetos
+      - governança executiva de projetos
+
+  - id: ia_dados_analytics
+    rotulo_pt: IA, dados, analytics
+    prioridade: alavanca
+    categorias: ["livros", "artigos"]
+    consultas_en:
+      - AI in project management
+      - artificial intelligence construction management
+      - AI project controls
+      - predictive analytics construction projects
+      - machine learning schedule risk
+      - data-driven project management
+      - project management analytics
+      - decision intelligence project management
+      - AI agents knowledge work
+      - large language models enterprise
+      - generative AI business applications
+    consultas_pt:
+      - inteligência artificial em gestão de projetos
+      - IA em obras
+      - IA em controle de projetos
+      - análise preditiva em projetos
+      - gestão orientada a dados
+      - analytics em gestão de projetos
+      - agentes de IA no trabalho
+      - modelos de linguagem no trabalho
+
+  - id: bim
+    rotulo_pt: BIM
+    prioridade: alavanca
+    categorias: ["livros", "artigos"]
+    consultas_en:
+      - BIM for project management
+      - 4D BIM construction planning
+      - 5D BIM cost management
+      - digital twin industrial projects
+      - building information modeling construction
+      - BIM project controls
+      - BIM for commissioning
+    consultas_pt:
+      - BIM em obras industriais
+      - BIM 4D
+      - BIM 5D
+      - gêmeo digital industrial
+      - modelagem da informação da construção
+      - BIM em projetos industriais
+
+  - id: automacao
+    rotulo_pt: Automação
+    prioridade: alavanca
+    categorias: ["livros", "artigos"]
+    consultas_en:
+      - automation project reporting
+      - robotic process automation enterprise
+      - workflow automation engineering
+      - process automation industrial
+      - intelligent automation enterprise
+      - low code automation
+    consultas_pt:
+      - automação de relatórios
+      - automação de processos industriais
+      - automação inteligente
+      - dashboards de projetos
+      - automação de fluxos de trabalho
+
+  - id: lideranca_tecnica_decisao
+    rotulo_pt: Liderança técnica, decisão e influência
+    prioridade: comando
+    categorias: ["livros", "artigos"]
+    consultas_en:
+      - technical leadership complex projects
+      - leading engineering teams
+      - decision making under uncertainty
+      - negotiation project management
+      - influence without authority
+      - conflict management technical teams
+      - leadership project teams
+      - systems thinking management
+      - complex systems leadership
+    consultas_pt:
+      - liderança em projetos complexos
+      - liderança técnica
+      - gestão de equipes multidisciplinares
+      - tomada de decisão sob incerteza
+      - negociação em projetos
+      - influência sem autoridade
+      - gestão de conflitos técnicos
+      - pensamento sistêmico
+      - liderança em sistemas complexos
+
+  - id: financas_acoes_mercado
+    rotulo_pt: Finanças, mercado, ações, fusion analysis e comportamento
+    prioridade: expansao
+    categorias: ["livros", "artigos"]
+    consultas_en:
+      - behavioral finance
+      - stock market decision making
+      - portfolio allocation behavioral finance
+      - dividend investing research
+      - risk management investing
+      - probabilistic forecasting markets
+      - fundamental stock analysis
+      - equity research valuation
+      - value investing framework
+      - growth investing analysis
+      - fusion analysis investing
+      - integrated investment analysis
+      - multi-factor stock analysis
+      - quantitative equity analysis
+      - stock valuation methods
+    consultas_pt:
+      - finanças comportamentais
+      - mercado de ações
+      - tomada de decisão em investimentos
+      - investimento em dividendos
+      - alocação de portfólio
+      - gestão de risco em investimentos
+      - análise de ações
+      - análise fundamentalista
+      - valuation de empresas
+      - value investing
+      - análise fusion
+      - análise integrada de investimentos
+      - avaliação de empresas
+
+  - id: futuro_tecnologia_humanidade
+    rotulo_pt: Futuro, tecnologia e humanidade
+    prioridade: expansao
+    categorias: ["livros", "artigos"]
+    consultas_en:
+      - future of work artificial intelligence
+      - technology and society
+      - human machine collaboration
+      - artificial intelligence society
+      - robotics AI and humanity
+      - technological risk society
+    consultas_pt:
+      - futuro do trabalho
+      - tecnologia e sociedade
+      - colaboração humano máquina
+      - inteligência artificial e sociedade
+      - robótica e humanidade
+      - riscos tecnológicos sociedade
+
+  - id: hard_scifi
+    rotulo_pt: Hard-scifi e ficção científica tecnicamente consistente
+    prioridade: criativo
+    categorias: ["livros"]
+    percentual_maximo_relatorio: 15
+    consultas_en:
+      - hard science fiction
+      - hard sci-fi
+      - realistic science fiction
+      - near future science fiction
+      - engineering science fiction
+      - artificial intelligence science fiction
+      - space engineering science fiction
+      - cybernetics science fiction
+      - computational science fiction
+      - climate science fiction hard sci-fi
+      - first contact hard science fiction
+    consultas_pt:
+      - ficção científica hard
+      - hard sci-fi
+      - ficção científica realista
+      - ficção científica tecnológica
+      - ficção científica de futuro próximo
+      - ficção científica sobre inteligência artificial
+      - ficção científica engenharia espacial
+      - ficção científica computacional
+      - ficção científica climática
+      - ficção científica de primeiro contato

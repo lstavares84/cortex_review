@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cortex-review"
+version = "1.0.0"
+description = "Sistema local de curadoria inteligente de livros e artigos com otimização de custo Claude."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Lucas S. Tavares" }]
+dependencies = [
+  "requests>=2.31.0",
+  "python-dotenv>=1.0.1",
+  "PyYAML>=6.0.1",
+  "anthropic>=0.40.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "pytest-cov>=4.1.0",
+]
+
+[project.scripts]
+cortex-review = "cortex_review.executar:main"
+cortex-review-painel = "cortex_review.painel:main"
+cortex-review-precheck = "cortex_review.executar_precheck:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
