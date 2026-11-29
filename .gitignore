@@ -1,0 +1,33 @@
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# Arquivos temporários do Office
+~$*
+
+# Segredos
+.env
+.env.*
+!.env.example
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+# Dados pessoais e gerados pelo Lupa (README, seção de segurança)
+biblioteca/
+dados/banco/
+dados/logs/
+dados/painel/
+dados/relatorios_txt/
+dados/falhas_fontes/
+*.db
+*.log
